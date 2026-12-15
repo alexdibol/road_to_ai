@@ -1,55 +1,55 @@
-# El camino hacia la inteligencia artificial
-### De BERT a los agentes autónomos
+# The Road to Artificial Intelligence
+### From BERT to autonomous agents
 
-**Alejandro Reynoso · Diciembre de 2026**
+**Alejandro Reynoso · December 2026**
 
-[**Acceder a la plataforma educativa →**](https://alexdibol.github.io/road_to_ai/)
+[**Enter the learning platform →**](https://alexdibol.github.io/road_to_ai/)
 
-## Propósito
+## Purpose
 
-Esta colección presenta la evolución de la inteligencia artificial moderna desde la perspectiva de los profesionales de las finanzas. No se limita a enumerar modelos: examina cómo cambian los objetivos de entrenamiento, las capacidades de razonamiento y la posibilidad de delegar tareas.
+This collection presents the evolution of modern artificial intelligence from the perspective of financial practitioners. Rather than simply cataloguing models, it examines how training objectives, reasoning capabilities and the ability to delegate tasks have changed.
 
-Cinco preguntas organizan el recorrido: completar un espacio en blanco, continuar un texto, satisfacer las preferencias de un evaluador, alcanzar una respuesta correcta y completar una tarea. A través de ellas se estudian los antecedentes del transformer, BERT, GPT-2, el ajuste fino, el aprendizaje de preferencias, DeepSeek-R1, Claude Haiku 5.5 y los agentes autónomos.
+Five questions organise the journey: fill in a blank, continue a text, satisfy a judge's preferences, reach a correct answer, and complete a task. Through these objectives, the collection explores the origins of the transformer, BERT, GPT-2, fine-tuning, preference learning, DeepSeek-R1, Claude Haiku 5.5 and autonomous agents.
 
-## Materiales
+## Learning materials
 
-| Nivel | Recurso | Enfoque |
+| Level | Resource | Focus |
 |---|---|---|
-| 01 | [El manual de historietas](https://alexdibol.github.io/road_to_ai/#historietas) | Una conversación ilustrada con la inteligencia artificial |
-| 02 | [El manual visual](https://alexdibol.github.io/road_to_ai/#manual) | Diez infografías, preguntas y experimentos |
-| 03 | [La monografía](https://alexdibol.github.io/road_to_ai/#monografia) | De BERT a los agentes autónomos |
-| 04 | [La conferencia en audio](https://alexdibol.github.io/road_to_ai/#conferencia) | Una explicación para escuchar |
-| 05 | [El laboratorio computacional](https://alexdibol.github.io/road_to_ai/#laboratorio) | Cinco etapas para experimentar |
+| 01 | [The cartoon handbook](https://alexdibol.github.io/road_to_ai/#historietas) | An illustrated conversation with artificial intelligence. |
+| 02 | [The visual handbook](https://alexdibol.github.io/road_to_ai/#manual) | Ten infographics, questions and experiments. |
+| 03 | [The monograph](https://alexdibol.github.io/road_to_ai/#monografia) | From BERT to autonomous agents. |
+| 04 | [The audio lecture](https://alexdibol.github.io/road_to_ai/#conferencia) | A complete English lecture and available Spanish segments. |
+| 05 | [The computational laboratory](https://alexdibol.github.io/road_to_ai/#laboratorio) | Five stages of experimentation. |
 
-El manual de historietas presenta personajes ficticios y distingue los hechos de las licencias narrativas. El manual visual organiza diez infografías con preguntas para equipos y conexiones con experimentos. La monografía desarrolla los fundamentos, la evidencia y las implicaciones para las finanzas. La conferencia en español se encuentra en preparación; se enlazan los segmentos disponibles.
+The cartoon handbook introduces fictional characters and distinguishes facts from narrative licence. The visual handbook organises ten infographics with questions for teams and connections to experiments. The monograph develops the foundations, evidence and implications for finance.
 
-## Laboratorio computacional
+## Computational laboratory
 
-| Cuaderno | Contenido |
+| Notebook | Content |
 |---|---|
-| NB1 | BERT: atención, arquitectura transformer y experimentos con un modelo pequeño. |
-| NB2 | GPT-2: ajuste fino completo frente a LoRA, con ejemplos de calificación crediticia. |
-| NB3 | Entrenamiento de un modelo de razonamiento: inicio supervisado, GRPO, recompensas y destilación. |
-| NB4 | Claude Haiku 5.5: esfuerzo de razonamiento, calibración, preferencias y coste. |
-| NB5 | Agentes autónomos: herramientas, ciclos, planificación, MCP, controles y fiabilidad. |
+| NB1 | BERT: attention, transformer architecture and experiments with a small model. |
+| NB2 | GPT-2: full fine-tuning versus LoRA, with credit-rating examples. |
+| NB3 | Training a reasoning model: supervised cold start, GRPO, rewards and distillation. |
+| NB4 | Claude Haiku 5.5: reasoning effort, calibration, preferences and cost. |
+| NB5 | Autonomous agents: tools, loops, planning, MCP, controls and reliability. |
 
-El método de los cuadernos combina preguntas dirigidas al modelo con experimentos y mediciones. Algunos ejercicios utilizan servicios externos y requieren credenciales propias. No se divulgan claves en los materiales del sitio.
+The notebooks combine questions addressed to models with experiments and measurements. Some exercises use external services and require personal credentials. Never disclose API keys or confidential information.
 
-## Declaración de uso de IA generativa, autoría y responsabilidad
+## Generative AI disclosure, authorship and accountability
 
-**Transparencia.** Se utilizaron herramientas de inteligencia artificial generativa en la preparación y producción de algunos materiales educativos, incluyendo, cuando corresponde, textos, ilustraciones, traducciones, audios, ejemplos computacionales y código.
+**Disclosure of AI-assisted production.** Generative artificial intelligence tools were used in preparing and producing some educational materials, including, where applicable, written explanations, illustrations, translations, audio presentations, computational examples and code.
 
-**Autoría y agencia intelectual.** Alejandro Reynoso conserva la dirección intelectual, pedagógica y editorial del proyecto. La concepción, formulación de preguntas, selección y organización de contenidos, supervisión del trabajo asistido por IA y decisiones sobre la presentación final corresponden al autor humano. La IA generativa es una herramienta de apoyo y colaboración, no un autor ni un sujeto responsable independiente.
+**Human authorship and intellectual agency.** Alejandro Reynoso retains intellectual, pedagogical and editorial direction of the project. Its conception, formulation of questions, selection and organisation of content, supervision of AI-assisted work and decisions concerning the final presentation remain the responsibility of the human author. Generative AI is a tool and collaborative aid, not an author or independently accountable contributor.
 
-**Responsabilidad.** El autor asume la responsabilidad por los contenidos, interpretaciones, decisiones editoriales e integridad de los materiales. El uso de IA no transfiere ni disminuye esa responsabilidad. Los materiales pueden contener errores, omisiones o imprecisiones; se recomienda verificar independientemente las afirmaciones, referencias y resultados.
+**Responsibility.** The author assumes responsibility for the content, interpretations, editorial decisions and integrity of the materials. AI assistance does not transfer or diminish human accountability. Materials may contain errors, omissions or inaccuracies; readers should independently verify claims, references and computational results.
 
-**Alcance educativo.** Los materiales se ofrecen con fines educativos y de investigación, tal como están, sin garantías de exactitud, integridad, fiabilidad o adecuación para un propósito específico. No constituyen asesoría financiera, de inversión, jurídica o regulatoria. Los ejemplos y simulaciones no son sistemas validados para producción ni reconstrucciones de modelos propietarios. Deben respetarse las políticas institucionales, la confidencialidad y los términos de terceros.
+**Educational-use disclaimer.** Materials are provided for educational and research purposes only, on an as-is basis, without warranties of accuracy, completeness, reliability or fitness for a particular purpose. They do not constitute financial, investment, legal or regulatory advice. Examples and simulations are neither validated production systems nor reconstructions of proprietary models. Users should observe institutional policies, confidentiality requirements and third-party terms.
 
-**Independencia y derechos de terceros.** Las referencias a modelos y proveedores tienen fines descriptivos y educativos. No implican afiliación, patrocinio ni respaldo. Las marcas y derechos de terceros pertenecen a sus titulares.
+**Independence and third-party rights.** References to models and providers are descriptive and educational. They do not imply affiliation, sponsorship or endorsement. Third-party names, trademarks and intellectual property remain the property of their respective owners.
 
-## Repositorio y acceso
+## Repository and access
 
-La plataforma está escrita en español y conserva los materiales originales en Google Drive. Los tres PDF principales disponibles al momento de la publicación están en inglés; los cuadernos y las infografías conservan su idioma original. No se presenta la conferencia española como completa mientras sólo estén disponibles sus segmentos. El acceso depende de los permisos de Google Drive.
+This repository hosts the English-language educational landing page. Original learning materials remain in Google Drive and are subject to its sharing permissions. The complete English audio lecture is available alongside the Spanish lecture segments.
 
 ```text
 road_to_ai/
@@ -59,6 +59,6 @@ road_to_ai/
     └── .nojekyll
 ```
 
-Sitio estático preparado para GitHub Pages desde la rama `main`, carpeta `/docs`, sin proceso de compilación.
+The static website is designed for GitHub Pages publication from the `main` branch and the `/docs` directory. No build step is required.
 
 Copyright © 2026 Alejandro Reynoso.
