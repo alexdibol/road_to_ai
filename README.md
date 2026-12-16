@@ -18,7 +18,7 @@ Five questions organise the journey: fill in a blank, continue a text, satisfy a
 | 01 | [The cartoon handbook](https://alexdibol.github.io/road_to_ai/#historietas) | An illustrated conversation with artificial intelligence. |
 | 02 | [The visual handbook](https://alexdibol.github.io/road_to_ai/#manual) | Ten infographics, questions and experiments. |
 | 03 | [The monograph](https://alexdibol.github.io/road_to_ai/#monografia) | From BERT to autonomous agents. |
-| 04 | [The audio lecture](https://alexdibol.github.io/road_to_ai/#conferencia) | A complete English lecture and available Spanish segments. |
+| 04 | [The audio lecture](https://alexdibol.github.io/road_to_ai/#conferencia) | A complete English lecture. |
 | 05 | [The computational laboratory](https://alexdibol.github.io/road_to_ai/#laboratorio) | Five stages of experimentation. |
 
 The cartoon handbook introduces fictional characters and distinguishes facts from narrative licence. The visual handbook organises ten infographics with questions for teams and connections to experiments. The monograph develops the foundations, evidence and implications for finance.
@@ -49,7 +49,7 @@ The notebooks combine questions addressed to models with experiments and measure
 
 ## Repository and access
 
-This repository hosts the English-language educational landing page. Original learning materials remain in Google Drive and are subject to its sharing permissions. The complete English audio lecture is available alongside the Spanish lecture segments.
+This repository hosts the English-language educational landing page. Original learning materials remain in Google Drive and are subject to its sharing permissions. The complete English audio lecture is available through the landing page.
 
 ```text
 road_to_ai/
