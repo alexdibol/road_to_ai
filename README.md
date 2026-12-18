@@ -20,6 +20,7 @@ Five questions organise the journey: fill in a blank, continue a text, satisfy a
 | 03 | [The monograph](https://alexdibol.github.io/road_to_ai/#monografia) | From BERT to autonomous agents. |
 | 04 | [The audio lecture](https://alexdibol.github.io/road_to_ai/#conferencia) | A complete English lecture. |
 | 05 | [The computational laboratory](https://alexdibol.github.io/road_to_ai/#laboratorio) | Five stages of experimentation. |
+| 06 | [Further study](https://alexdibol.github.io/road_to_ai/#further-study) | From text to judgment: how training evolves. |
 
 The cartoon handbook introduces fictional characters and distinguishes facts from narrative licence. The visual handbook organises ten infographics with questions for teams and connections to experiments. The monograph develops the foundations, evidence and implications for finance.
 
@@ -34,6 +35,17 @@ The cartoon handbook introduces fictional characters and distinguishes facts fro
 | NB5 | Autonomous agents: tools, loops, planning, MCP, controls and reliability. |
 
 The notebooks combine questions addressed to models with experiments and measurements. Some exercises use external services and require personal credentials. Never disclose API keys or confidential information.
+
+## Further study
+
+### 1.1. [From Text to Judgment](https://alexdibol.github.io/road_to_ai/further-study/from-text-to-judgment.html)
+
+Trace the evolution of training from text prediction to instruction, reasoning practice and action.
+
+- [Handbook: From Text to Judgment — visual guide (PDF)](https://drive.google.com/file/d/1r92ykGGfBhMR4ZGIZSOpXc27YVSd8_uw/view)
+- [Monograph: From Text to Judgment (PDF)](https://drive.google.com/file/d/1CqA5uIJS912Z2oEqcheqL_1s2aK1bvcR/view)
+- [Audio lecture: From Text to Judgment (MP3)](https://drive.google.com/file/d/1zvnNOkBwo1P4au2_GVvyftp5wy24wL2m/view)
+- [Computational laboratory: Four Kinds of Training (IPYNB)](https://drive.google.com/file/d/1h0Cc01JgvlqiHDtkn1lvRjf0-sGfdP8D/view)
 
 ## Generative AI disclosure, authorship and accountability
 
@@ -56,6 +68,9 @@ road_to_ai/
 ├── README.md
 └── docs/
     ├── index.html
+    ├── logo.webp
+    ├── further-study/
+    │   └── from-text-to-judgment.html
     └── .nojekyll
 ```
 
